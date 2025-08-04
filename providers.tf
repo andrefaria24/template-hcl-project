@@ -1,0 +1,3 @@
+# provider "Foo" {
+#   # Provider Settings
+# }
